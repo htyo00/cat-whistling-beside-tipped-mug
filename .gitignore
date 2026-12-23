@@ -1,0 +1,7 @@
+output/
+out/
+out2/
+entry.png
+__pycache__/
+*.pyc
+transcripts.tar.gz
